@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Data Files (generated, not tracked)
+data/raw/*.csv
+data/raw/*.parquet
+data/cleaned/*.csv
+data/cleaned/*.parquet
+data/features/*.csv
+data/features/*.parquet
+data/models/*.joblib
+data/models/*.pkl
+data/models/*.pickle
+
+# Keep data directories
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+!data/features/.gitkeep
+!data/models/.gitkeep
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Mypy
+.mypy_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Docker
+*.log
